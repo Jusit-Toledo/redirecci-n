@@ -2,12 +2,30 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>Redireccion</title>
+  <title>Oasis The Leisure Club</title>
   <base href="/">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="icon" type="image/x-icon" href="icon.ico">
+  <style>
+    @keyframes indeterminate {
+      0% {
+        transform: translateX(-120%);
+      }
+      100% {
+        transform: translateX(350%);
+      }
+    }
+  </style>
 </head>
-<body>
-  <app-root></app-root>
+<body class="min-h-screen m-0 flex flex-col items-center justify-center gap-4">
+  <!-- <app-root></app-root> -->
+  <img src="/logo.png" width="300" height="300" alt="logotipo Oasis The Leisure Club">
+  <div class="relative h-1.5 w-[min(320px,80vw)] overflow-hidden rounded-full bg-slate-200" aria-label="Cargando">
+    <div
+      class="absolute top-0 h-full w-2/5 rounded-full bg-[#3f5364]"
+      style="animation: indeterminate 1.1s ease-in-out infinite;"
+    ></div>
+  </div>
+
 </body>
 </html>
